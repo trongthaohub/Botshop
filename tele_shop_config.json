@@ -1,0 +1,15 @@
+{
+  "admin_id": 5659580284,
+  "bot_token": "8387965018:AAGcRo2UAWbMIWS_yp1aw3C9l9XVEte6-vw",
+  "log_group_id": 0,
+  "start_video_path": "",
+  "vietqr_bank_name": "Vietcombank",
+  "vietqr_bank_id": "vietcombank",
+  "vietqr_stk": "",
+  "vietqr_ctk": "",
+  "vietqr_template": "compact2",
+  "bank_v3_name": "Vietcombank",
+  "bank_v3_token": "",
+  "poll_interval": 15,
+  "auto_bank_api_text": ""
+}
